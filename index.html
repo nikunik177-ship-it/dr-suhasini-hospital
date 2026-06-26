@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Suhasini Hospital | Advanced Maternity, Laparoscopy & Infertility Center Kengeri</title>
+    <meta name="description" content="Leading maternity and laparoscopic surgery hospital in Bengaluru. Led by Dr. Suhasini S. Akash, providing 24/7 emergency maternity care, advanced infertility treatments, and general surgery.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">Dr. Suhasini</span> Hospital
+            </a>
+            
+            <nav class="main-nav" id="main-nav">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Specializations</a>
+                <a href="#about" class="nav-link">About the Doctor</a>
+                <a href="#visiting-hours" class="nav-link">Visiting Hours</a>
+                <a href="#location" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="status-badge-container">
+                    <span class="status-indicator-dot" id="status-dot"></span>
+                    <span class="status-text" id="status-label">Checking Clinic Status...</span>
+                </div>
+                <a href="tel:08028485026" class="btn-phone">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>080 2848 5026</span>
+                </a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay -->
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-glow"></div>
+            <div class="section-container hero-container">
+                <div class="hero-content">
+                    <div class="badge-new animate-fade-in">
+                        <span class="badge-dot"></span>
+                        Trusted Healthcare in Bengaluru Since 2000
+                    </div>
+                    <h1 class="hero-title animate-slide-up">
+                        Caring for Life's Most <span class="gradient-text">Precious Beginnings</span>
+                    </h1>
+                    <p class="hero-subtitle animate-slide-up-delay">
+                        Providing premier Obstetrics, Gynaecology, Infertility treatments, and General & Laparoscopic Surgeries under the expert guidance of <strong>Dr. Suhasini S. Akash</strong>.
+                    </p>
+                    <div class="hero-ctas animate-slide-up-delay-2">
+                        <button class="btn btn-primary" id="open-booking-hero">
+                            Book a Consultation
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </button>
+                        <a href="tel:08028485026" class="btn btn-secondary">
+                            <span class="pulse-ring"></span>
+                            Emergency Helpline
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">25+</span>
+                            <span class="stat-desc">Years of Clinical Excellence</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10k+</span>
+                            <span class="stat-desc">Happy Families Welcomed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-desc">Emergency Maternity Response</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual animate-fade-in">
+                    <div class="visual-card">
+                        <img src="images/hospital_front.png" alt="Dr. Suhasini Hospital Front Entrance" class="hero-img">
+                        <div class="card-glow"></div>
+                        <div class="visual-badge location-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Kengeri Satellite Town, Bengaluru
+                        </div>
+                        <div class="visual-badge care-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                            Laparoscopy & Maternity Specialist
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services/Specializations Section -->
+        <section id="services" class="services-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title-label">Specialized Clinical Services</h2>
+                    <h3 class="section-main-heading">Expert Care Tailored for Your Well-being</h3>
+                    <p class="section-sub-heading">We integrate cutting-edge surgical methodologies with absolute personal warmth to ensure unmatched medical outcomes.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                                <path d="M12 6v12M6 12h12"/>
+                            </svg>
+                        </div>
+                        <h4 class="service-card-title">Maternity & Pregnancy Care</h4>
+                        <p class="service-card-description">Comprehensive prenatal, delivery, and postnatal programs. Specialized in high-risk pregnancies, gestational management, and pain-managed labor with 24/7 obstetric support.</p>
+                        <ul class="service-features">
+                            <li>High-risk pregnancy monitoring</li>
+                            <li>Comfort-focused labor suites</li>
+                            <li>Advanced neonatal emergency preparedness</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/><path d="M12 8l-4 4h8z"/>
+                            </svg>
+                        </div>
+                        <h4 class="service-card-title">Infertility Specialist Treatments</h4>
+                        <p class="service-card-description">Empathetic and evidence-based diagnostic pathways for couples. Offering customized reproductive health support, ovulation induction, and state-of-the-art diagnostic therapies.</p>
+                        <ul class="service-features">
+                            <li>Endocrine profile assessment</li>
+                            <li>Follicular monitoring & tracking</li>
+                            <li>Targeted clinical fertility therapies</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                            </svg>
+                        </div>
+                        <h4 class="service-card-title">Laparoscopic & General Surgery</h4>
+                        <p class="service-card-description">Minimally invasive keyhole surgeries resulting in significantly smaller scars, minimal pain, shorter hospital stays, and vastly accelerated post-surgical recovery times.</p>
+                        <ul class="service-features">
+                            <li>Laparoscopic cystectomy & hysterectomy</li>
+                            <li>Keyhole appendectomy & cholecystectomy</li>
+                            <li>Advanced diagnostic laparoscopy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Doctor Section -->
+        <section id="about" class="about-section">
+            <div class="section-container grid-2">
+                <div class="about-visual">
+                    <div class="doctor-badge-card">
+                        <div class="dr-header">
+                            <span class="dr-prefix">Specialist In Charge</span>
+                            <h3 class="dr-name">Dr. Suhasini S. Akash</h3>
+                            <span class="dr-credentials">MBBS, M.S. (OBG)</span>
+                        </div>
+                        <div class="dr-body">
+                            <p class="dr-subtext">Obstetrics & Gynaecology Specialist, Infertility Consultant & Laparoscopic Surgeon</p>
+                            <div class="divider"></div>
+                            <div class="dr-meta-item">
+                                <span class="meta-label">Mobile Hotline</span>
+                                <a href="tel:9886028605" class="meta-val">98860 28605</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="consultancy-card">
+                        <img src="images/hospital_sign.png" alt="Saanvi Health Care Consultancy Signpost" class="consultancy-img">
+                        <div class="consultancy-caption">
+                            <strong>Saanvi Health Care Consultancy</strong>
+                            <span>Integrated pharmacy and lab consultancy situated adjacent to the hospital.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <h2 class="section-title-label">Experienced Medical Leadership</h2>
+                    <h3 class="section-main-heading">Decades of Dedicated Patient Care</h3>
+                    <p class="about-para">
+                        Under the clinical leadership of <strong>Dr. Suhasini S. Akash</strong>, our facility offers unparalleled medical and surgical care. Combining advanced clinical training with a personalized, patient-first approach, Dr. Suhasini ensures that every mother, newborn, and surgical patient receives the highest degree of attention and medical safety.
+                    </p>
+                    
+                    <div class="about-checklist">
+                        <div class="check-item">
+                            <div class="check-icon">✓</div>
+                            <div class="check-text">
+                                <strong>Individualized Attention:</strong> No generic treatment plans. Every medical journey is mapped specifically to the patient's lifestyle and profile.
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <div class="check-icon">✓</div>
+                            <div class="check-text">
+                                <strong>Evidence-Based Practices:</strong> Utilizing verified global protocols for maternity health, keyhole surgeries, and gynaecological safety.
+                            </div>
+                        </div>
+                        <div class="check-item">
+                            <div class="check-icon">✓</div>
+                            <div class="check-text">
+                                <strong>Compassionate Staff:</strong> Backed by a nursing team renowned for their soft skills, responsiveness, and emotional support.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-cta-box">
+                        <p>Need specialized medical advice or looking to schedule a pregnancy consultation?</p>
+                        <button class="btn btn-primary btn-booking-modal-trigger">Schedule Consultation</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visiting Hours Widget Section -->
+        <section id="visiting-hours" class="visiting-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title-label">Visiting Hours & Clinic Rules</h2>
+                    <h3 class="section-main-heading">Plan Your Visit Smoothly</h3>
+                    <p class="section-sub-heading">To maintain maximum hygiene, safety, and silence for recovering patients, we enforce structured visiting slots.</p>
+                </div>
+
+                <div class="visiting-grid">
+                    <div class="visiting-clock-card">
+                        <h4 class="visiting-title">Live Visiting Slot Indicator</h4>
+                        <p class="visiting-desc">Based on the current time in Bengaluru, see if the hospital is currently open for visitors.</p>
+                        
+                        <div class="live-status-clock">
+                            <div class="time-display" id="live-time">00:00:00 AM</div>
+                            <div class="status-indicator-pill" id="live-status-pill">
+                                Checking...
+                            </div>
+                        </div>
+
+                        <div class="visiting-slots-list">
+                            <!-- Slot 1 -->
+                            <div class="slot-row" id="slot-morning">
+                                <span class="slot-label">Morning Slot</span>
+                                <span class="slot-time">07:30 AM to 09:00 AM</span>
+                                <span class="slot-status-indicator">Pending</span>
+                            </div>
+                            <!-- Slot 2 -->
+                            <div class="slot-row" id="slot-afternoon">
+                                <span class="slot-label">Afternoon Slot</span>
+                                <span class="slot-time">12:30 PM to 02:00 PM</span>
+                                <span class="slot-status-indicator">Pending</span>
+                            </div>
+                            <!-- Slot 3 -->
+                            <div class="slot-row" id="slot-night">
+                                <span class="slot-label">Night Slot</span>
+                                <span class="slot-time">07:30 PM to 09:00 PM</span>
+                                <span class="slot-status-indicator">Pending</span>
+                            </div>
+                        </div>
+
+                        <div class="clinic-rules-notice">
+                            <div class="notice-icon">⚠️</div>
+                            <p class="notice-text">
+                                <strong>Patient Recovery Rule:</strong> Footwear is strictly prohibited inside medical wards. Please leave your footwear in the designated shelves at the entrance as indicated by our display signs.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="visiting-photo-card">
+                        <div class="photo-container">
+                            <img src="images/visiting_hours.png" alt="Dr. Suhasini Hospital Official Visiting Hours Signboard" class="visiting-sign-img">
+                            <div class="overlay-note">Official Facility Schedule Signboard</div>
+                        </div>
+                        <div class="facility-notice-box">
+                            <h5>Important Guidelines</h5>
+                            <ul>
+                                <li>Emergency maternity admissions are accepted <strong>24 Hours a day, 7 days a week</strong>.</li>
+                                <li>Only 1 attendant card is issued per patient in the ward rooms.</li>
+                                <li>Children under 12 years are not allowed as visitors in the patient recovery wards to prevent infection risks.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials/Reviews Section -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title-label">Patient Feedback & Reviews</h2>
+                    <h3 class="section-main-heading">Real Stories of Welcomes & Safe Recoveries</h3>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon">“</div>
+                        <p class="testimonial-text">
+                            Dr. Suhasini gave exceptionally good treatment during my entire pregnancy. The staff are incredibly friendly, reassuring, and always responsive to calls even late at night.
+                        </p>
+                        <div class="divider"></div>
+                        <div class="patient-info">
+                            <div class="patient-avatar">AT</div>
+                            <div>
+                                <h5 class="patient-name">Asheerin Taj</h5>
+                                <span class="patient-tag">Maternity Patient</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon">“</div>
+                        <p class="testimonial-text">
+                            Undoubtedly the fastest and most efficient emergency maternity service in Kengeri Satellite Town. When my sister went into early labor, their emergency response team was prepped and ready the minute we arrived.
+                        </p>
+                        <div class="divider"></div>
+                        <div class="patient-info">
+                            <div class="patient-avatar">IS</div>
+                            <div>
+                                <h5 class="patient-name">Impana S. K.</h5>
+                                <span class="patient-tag">Emergency Care Family</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon">“</div>
+                        <p class="testimonial-text">
+                            Having laparoscopic surgery here was extremely smooth. Minimal pain and I was back on my feet in two days. Dr. Suhasini is thorough, clear, and explains every step of the procedure.
+                        </p>
+                        <div class="divider"></div>
+                        <div class="patient-info">
+                            <div class="patient-avatar">RP</div>
+                            <div>
+                                <h5 class="patient-name">Rajesh Prasad</h5>
+                                <span class="patient-tag">Laparoscopy Patient</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Commitment Box to counter balance critical feedback -->
+                <div class="service-commitment-card">
+                    <div class="commitment-badge">Our Commitment</div>
+                    <h4>Continuous Care & Patient Experience Improvement</h4>
+                    <p>At Dr. Suhasini Hospital, we value transparency and clinical excellence. We continually train our medical staff and admin teams in clinical soft-skills to ensure every patient experiences absolute respect, clear communication, and warm, professional care during their visit.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location & Contact Section -->
+        <section id="location" class="location-section">
+            <div class="section-container grid-2">
+                <div class="contact-info-block">
+                    <h2 class="section-title-label">Find Dr. Suhasini Hospital</h2>
+                    <h3 class="section-main-heading">Conveniently Located in Kengeri Satellite Town</h3>
+                    <p class="location-intro">Located parallel to the railway line, making it highly accessible for patients across Bengaluru and surrounding regions.</p>
+                    
+                    <div class="contact-details-list">
+                        <div class="contact-detail-item">
+                            <div class="icon-box">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div class="detail-text">
+                                <strong>Hospital Address</strong>
+                                <span>#1011, Railway Parallel Road, Stage I, Kengeri Satellite Town, Bengaluru, Karnataka 560060</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="icon-box">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="detail-text">
+                                <strong>Call for Enquiries</strong>
+                                <span>080 2848 5026</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="icon-box">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div class="detail-text">
+                                <strong>Outpatient Consultation</strong>
+                                <span>Mon - Sat: 9:00 AM - 1:00 PM &amp; 5:00 PM - 8:30 PM (Maternity emergencies open 24/7)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="action-buttons-group">
+                        <a href="https://maps.google.com/?q=Dr.+Suhasini+Hospital+Kengeri+Satellite+Town+Bengaluru" target="_blank" rel="noopener" class="btn btn-primary">
+                            Get Directions
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                        </a>
+                        <button class="btn btn-secondary btn-booking-modal-trigger">Request a Callback</button>
+                    </div>
+                </div>
+
+                <div class="map-visual-card">
+                    <iframe class="map-iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.066708688406!2d77.4789508!3d12.9034177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3ee6b66ad827%3A0x6bfa33f6782ffce!2sDr.%20Suhasini%20Hospital!5e0!3m2!1sen!2sin!4v1719360000000!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Map location for Dr. Suhasini Hospital"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h4>Dr. Suhasini Hospital</h4>
+                <p>Advanced maternity, laparoscopic keyhole surgery, and clinical infertility treatments. Empowering patient health with state of the art safety and care.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h5>Quick Links</h5>
+                <a href="#hero">Home</a>
+                <a href="#services">Specializations</a>
+                <a href="#about">About the Doctor</a>
+                <a href="#visiting-hours">Visiting Hours</a>
+                <a href="#location">Directions & Contact</a>
+            </div>
+
+            <div class="footer-contact">
+                <h5>Maternity Emergencies</h5>
+                <p class="emergency-number">080 2848 5026</p>
+                <p>Walk-in admissions are accepted 24/7 for obstetric and maternity emergencies.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dr. Suhasini Hospital. All rights reserved. Associated with Saanvi Health Care Consultancy.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Appointment Booking Modal -->
+    <div class="booking-modal" id="booking-modal" aria-hidden="true" role="dialog">
+        <div class="modal-box">
+            <button class="modal-close-btn" id="close-booking-modal" aria-label="Close Modal">&times;</button>
+            <div class="modal-header">
+                <h3>Schedule a Consultation</h3>
+                <p>Fill out the details below, and our coordinator will confirm your exact slot via SMS or phone call within 30 minutes.</p>
+            </div>
+            <form class="booking-form" id="booking-form">
+                <div class="form-group">
+                    <label for="patient-name">Patient's Full Name *</label>
+                    <input type="text" id="patient-name" required placeholder="Enter name">
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="patient-phone">Phone Number *</label>
+                        <input type="tel" id="patient-phone" required placeholder="10-digit mobile number">
+                    </div>
+                    <div class="form-group">
+                        <label for="consultation-type">Specialization Required *</label>
+                        <select id="consultation-type" required>
+                            <option value="" disabled selected>Select a department</option>
+                            <option value="maternity">Pregnancy &amp; Maternity Care</option>
+                            <option value="infertility">Infertility &amp; Conception Consultation</option>
+                            <option value="laparoscopy">Laparoscopic Keyhole Surgery</option>
+                            <option value="general">General Gynaecology / Wellness check</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="preferred-date">Preferred Date *</label>
+                        <input type="date" id="preferred-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="preferred-slot">Preferred Visiting Window *</label>
+                        <select id="preferred-slot" required>
+                            <option value="" disabled selected>Select a time window</option>
+                            <option value="morning">Morning (09:30 AM - 12:30 PM)</option>
+                            <option value="evening">Evening (05:30 PM - 08:30 PM)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="patient-notes">Additional Notes or Symptoms (Optional)</label>
+                    <textarea id="patient-notes" rows="3" placeholder="Briefly explain your requirement"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full-width">
+                    Submit Booking Request
+                </button>
+            </form>
+            <div class="modal-success-screen" id="modal-success-screen">
+                <div class="success-icon">✓</div>
+                <h4>Consultation Requested!</h4>
+                <p>We have logged your request. A coordinator will call you shortly at <strong id="success-phone"></strong> to verify your slot for <span id="success-date"></span>.</p>
+                <button class="btn btn-primary" id="btn-success-close">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="app.js"></script>
+</body>
+</html>
